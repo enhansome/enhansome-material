@@ -19,7 +19,7 @@
             "open_issues": 428,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54382,
+            "stars": 54388,
             "topics": [
               "android",
               "icons",
@@ -325,11 +325,11 @@
             "id": 23083156,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:15:52Z",
-            "open_issues": 1513,
+            "last_commit": "2026-11-29T12:19:56Z",
+            "open_issues": 1514,
             "owner": "mui",
             "repo": "material-ui",
-            "stars": 99408,
+            "stars": 99423,
             "topics": [
               "design-system",
               "material-design",
@@ -572,7 +572,7 @@
             "open_issues": 430,
             "owner": "google",
             "repo": "material-design-lite",
-            "stars": 32193,
+            "stars": 32191,
             "topics": [
               "material",
               "material-components",
@@ -596,10 +596,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T10:09:15Z",
-            "open_issues": 1414,
+            "open_issues": 1413,
             "owner": "angular",
             "repo": "components",
-            "stars": 25050,
+            "stars": 25051,
             "topics": [
               "angular",
               "angular-components",
@@ -625,7 +625,7 @@
             "open_issues": 278,
             "owner": "angular",
             "repo": "material",
-            "stars": 16377,
+            "stars": 16376,
             "topics": [
               "angularjs",
               "angularjs-material",
@@ -860,7 +860,7 @@
             "open_issues": 139,
             "owner": "MaterialDesignInXAML",
             "repo": "MaterialDesignInXamlToolkit",
-            "stars": 16310,
+            "stars": 16308,
             "topics": [
               "c-sharp",
               "design",
@@ -898,7 +898,7 @@
             "open_issues": 12,
             "owner": "1sters",
             "repo": "material_design_zh",
-            "stars": 3042,
+            "stars": 3041,
             "topics": []
           },
           "first_seen": "2026-08-28T16:33:56.863Z"
@@ -974,7 +974,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:53:16.258Z",
+    "last_updated": "2026-11-29T13:14:36.225Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Google's material design libraries for different frameworks.",
