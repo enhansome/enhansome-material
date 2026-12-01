@@ -16,10 +16,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-23T02:18:57Z",
-            "open_issues": 428,
+            "open_issues": 430,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54394,
+            "stars": 54401,
             "topics": [
               "android",
               "icons",
@@ -325,11 +325,11 @@
             "id": 23083156,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T13:46:12Z",
-            "open_issues": 1504,
+            "last_commit": "2026-12-01T22:19:43Z",
+            "open_issues": 1503,
             "owner": "mui",
             "repo": "material-ui",
-            "stars": 99426,
+            "stars": 99435,
             "topics": [
               "design-system",
               "material-design",
@@ -356,7 +356,7 @@
             "open_issues": 790,
             "owner": "Dogfalo",
             "repo": "materialize",
-            "stars": 38762,
+            "stars": 38763,
             "topics": [
               "css",
               "css-framework",
@@ -572,7 +572,7 @@
             "open_issues": 430,
             "owner": "google",
             "repo": "material-design-lite",
-            "stars": 32192,
+            "stars": 32194,
             "topics": [
               "material",
               "material-components",
@@ -595,11 +595,11 @@
             "id": 49016322,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:35:54Z",
-            "open_issues": 1401,
+            "last_commit": "2026-12-01T12:59:49Z",
+            "open_issues": 1399,
             "owner": "angular",
             "repo": "components",
-            "stars": 25051,
+            "stars": 25052,
             "topics": [
               "angular",
               "angular-components",
@@ -625,7 +625,7 @@
             "open_issues": 278,
             "owner": "angular",
             "repo": "material",
-            "stars": 16376,
+            "stars": 16375,
             "topics": [
               "angularjs",
               "angularjs-material",
@@ -974,7 +974,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:13:55.743Z",
+    "last_updated": "2026-12-01T22:29:16.211Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Google's material design libraries for different frameworks.",
