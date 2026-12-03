@@ -19,7 +19,7 @@
             "open_issues": 430,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54401,
+            "stars": 54409,
             "topics": [
               "android",
               "icons",
@@ -325,11 +325,11 @@
             "id": 23083156,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T22:19:43Z",
-            "open_issues": 1503,
+            "last_commit": "2026-12-02T23:17:58Z",
+            "open_issues": 1501,
             "owner": "mui",
             "repo": "material-ui",
-            "stars": 99435,
+            "stars": 99436,
             "topics": [
               "design-system",
               "material-design",
@@ -356,7 +356,7 @@
             "open_issues": 790,
             "owner": "Dogfalo",
             "repo": "materialize",
-            "stars": 38763,
+            "stars": 38762,
             "topics": [
               "css",
               "css-framework",
@@ -572,7 +572,7 @@
             "open_issues": 430,
             "owner": "google",
             "repo": "material-design-lite",
-            "stars": 32194,
+            "stars": 32193,
             "topics": [
               "material",
               "material-components",
@@ -595,8 +595,8 @@
             "id": 49016322,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:59:49Z",
-            "open_issues": 1399,
+            "last_commit": "2026-12-02T19:29:21Z",
+            "open_issues": 1398,
             "owner": "angular",
             "repo": "components",
             "stars": 25052,
@@ -974,7 +974,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:29:16.211Z",
+    "last_updated": "2026-12-03T03:41:24.965Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Google's material design libraries for different frameworks.",
